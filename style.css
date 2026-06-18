@@ -1,0 +1,115 @@
+/* the whole page */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a1a2e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* the quiz box */
+#quiz-container {
+    background-color: #16213e;
+    color: #ffffff;
+    width: 600px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+/* title */
+h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #e94560;
+}
+
+/* question number */
+#question-number {
+    font-size: 0.9rem;
+    color: #a8a8b3;
+    margin-bottom: 20px;
+}
+
+/* question text */
+#question-text {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+/* answer buttons container */
+#choices-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+/* each answer button */
+#choices-container button {
+    background-color: #0f3460;
+    color: #ffffff;
+    border: 2px solid #e94560;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* button hover effect */
+#choices-container button:hover {
+    background-color: #e94560;
+    color: #ffffff;
+}
+
+/* correct answer - green */
+.correct {
+    background-color: #2ecc71 !important;
+    border-color: #2ecc71 !important;
+}
+
+/* wrong answer - red */
+.wrong {
+    background-color: #e74c3c !important;
+    border-color: #e74c3c !important;
+}
+
+/* feedback text */
+#feedback {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    min-height: 25px;
+}
+
+/* score text */
+#score {
+    font-size: 1rem;
+    color: #a8a8b3;
+    margin-bottom: 20px;
+}
+
+/* next button */
+#next-btn {
+    background-color: #e94560;
+    color: #ffffff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* next button hover */
+#next-btn:hover {
+    background-color: #c0392b;
+}
